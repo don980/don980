@@ -1,0 +1,85 @@
+{
+ "url": "https://revivme.com",
+ "title": "IV Drip Therapy & IV Vitamin Infusions & Injections | REVIV",
+ "description": "100+ Global IV Hydration & IM Vitamin Injections clinics. Signature IV Infusions and Booster Shots include Ultraviv, Vitaglow, Megaboost, B12 Shots, Glutathione, and CoQ10+.",
+ "themeColor": [],
+ "text_colors": [
+  [
+   "#0b20b6",
+   54
+  ],
+  [
+   "#ffffff",
+   49
+  ],
+  [
+   "#212121",
+   2
+  ],
+  [
+   "#1863dc",
+   2
+  ]
+ ],
+ "background_colors": [
+  [
+   "#ffffff",
+   55
+  ],
+  [
+   "#0b20b6",
+   37
+  ],
+  [
+   "#f3f4fb",
+   18
+  ],
+  [
+   "#1863dc",
+   1
+  ]
+ ],
+ "font_families": [
+  [
+   "__Lato_20b1cd",
+   99
+  ],
+  [
+   "ui-sans-serif",
+   8
+  ]
+ ],
+ "font_weights": [
+  [
+   "__Lato_20b1cd 400",
+   85
+  ],
+  [
+   "__Lato_20b1cd 700",
+   14
+  ],
+  [
+   "ui-sans-serif 400",
+   4
+  ],
+  [
+   "ui-sans-serif 500",
+   3
+  ],
+  [
+   "ui-sans-serif 700",
+   1
+  ]
+ ],
+ "css_vars": {
+  "--swiper-theme-color": "#007aff",
+  "--swiper-navigation-size": "44px"
+ },
+ "wordmark": {
+  "text": "",
+  "font": "__Lato_20b1cd, __Lato_Fallback_20b1cd",
+  "weight": "400",
+  "tracking": "normal",
+  "html": "<svg width=\"124\" height=\"15\" viewBox=\"0 0 124 15\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><g clip-path=\"url(#clip0_2825_2215)\"><mask id=\"mask0_2825_2215\" maskUnits=\"userSpaceOnUse\" x=\"0\" y=\"0\" width=\"125\" height=\"16\" style=\"mask-type: alpha;\"><rect width=\"124.224\" height=\"15.0214\" fill=\"black\"></rect></mask><g mask=\"url(#mask0_2825_2215)\"><path d=\"M90.4877 0C89.6485 0 88.9902 0.47111 88.990"
+ }
+}

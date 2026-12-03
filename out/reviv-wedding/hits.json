@@ -1,0 +1,165 @@
+[
+ {
+  "beat": 0,
+  "t": 0.0022,
+  "label": "rings draw",
+  "sfx": "impact"
+ },
+ {
+  "beat": 1,
+  "t": 0.5021,
+  "label": "YOUR",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "C6"
+  }
+ },
+ {
+  "beat": 1.5,
+  "t": 0.7521,
+  "label": "WEDDING",
+  "sfx": "thud"
+ },
+ {
+  "beat": 2.5,
+  "t": 1.2521,
+  "label": "PREP",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 4,
+  "t": 2.0021,
+  "label": "wellness-focused pill",
+  "sfx": "blip",
+  "opts": {
+   "pitch": "A5"
+  }
+ },
+ {
+  "beat": 8,
+  "t": 4.002,
+  "label": "ring opens to water",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.6,
+   "from": 400,
+   "to": 3000
+  }
+ },
+ {
+  "beat": 9,
+  "t": 4.502,
+  "label": "plenty of options",
+  "sfx": "click"
+ },
+ {
+  "beat": 10.5,
+  "t": 5.2519,
+  "label": "REVIV logo lands",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 14,
+  "t": 7.0018,
+  "label": "black push up",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.4,
+   "from": 2400,
+   "to": 500
+  }
+ },
+ {
+  "beat": 15,
+  "t": 7.5018,
+  "label": "Glutathione",
+  "sfx": "thud"
+ },
+ {
+  "beat": 16,
+  "t": 8.0018,
+  "label": "Vitamin C",
+  "sfx": "thud",
+  "opts": {
+   "pitch": 70
+  }
+ },
+ {
+  "beat": 18,
+  "t": 9.0017,
+  "label": "and more",
+  "sfx": "tick"
+ },
+ {
+  "beat": 20,
+  "t": 10.0017,
+  "label": "whip to hydration",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.45,
+   "from": 600,
+   "to": 2600,
+   "pan": 0.3
+  }
+ },
+ {
+  "beat": 20,
+  "t": 10.0017,
+  "label": "Hydromax lands",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "D6"
+  }
+ },
+ {
+  "beat": 26,
+  "t": 13.0015,
+  "label": "pan to energy",
+  "sfx": "whoosh",
+  "opts": {
+   "len": 0.45,
+   "from": 2600,
+   "to": 600,
+   "pan": -0.3
+  }
+ },
+ {
+  "beat": 26.5,
+  "t": 13.2515,
+  "label": "Megaboost lands",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "F6"
+  }
+ },
+ {
+  "beat": 27,
+  "t": 13.5015,
+  "label": "Miniboost lands",
+  "sfx": "pop",
+  "opts": {
+   "pitch": "A6"
+  }
+ },
+ {
+  "beat": 31.6,
+  "t": 15.8014,
+  "label": "end card",
+  "sfx": "impact"
+ },
+ {
+  "beat": 32,
+  "t": 16.0014,
+  "label": "logo",
+  "sfx": "bell",
+  "opts": {
+   "pitch": "C7"
+  }
+ }
+]
